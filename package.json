@@ -1,7 +1,7 @@
 {
   "dependencies": {
-    "@actual-app/api": "file:./actual-app-api.tgz",
-    "chromedriver": "^131.0.4",
+    "@actual-app/api": "latest",
+    "chromedriver": "latest",
     "dotenv": "^16.4.5",
     "jsdom": "^24.1.0",
     "readline-sync": "^1.4.10",
